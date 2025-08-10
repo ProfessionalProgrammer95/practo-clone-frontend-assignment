@@ -3,6 +3,7 @@ import { useRouter } from 'next/router';
 import { GoLocation } from 'react-icons/go';
 import { FiSearch } from 'react-icons/fi';
 
+
 function SearchBar(props) {
   const {recognisedSpecialities = [], onLocationChange, onSpecialityQuick,  onSubmit,} = props;
   const router = useRouter();
