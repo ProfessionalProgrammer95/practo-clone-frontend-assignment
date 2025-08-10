@@ -4,6 +4,7 @@ import Header from '@/components/Header.js';
 import Footer from '@/components/Footer.js';
 import HeroSection from '@/components/HeroSection';
 
+
  function HomePage() {
   return (
     <div className="bg-[#2d358a] text-white min-h-screen relative overflow-x-hidden">
